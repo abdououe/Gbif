@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and editor files
+.idea/
+.vscode/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+.cdsapirc
+*.pem
+*.key
+
+# Downloaded datasets and generated results
+/data/
+/data_gbif_maroc/
+/data_gbif_rabat/
+
+# OS files
+.DS_Store
+Thumbs.db

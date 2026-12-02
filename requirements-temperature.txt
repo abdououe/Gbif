@@ -1,0 +1,5 @@
+cdsapi>=0.7.7
+netCDF4>=1.6.5
+numpy>=1.26
+pandas>=2.2
+xarray>=2024.1
